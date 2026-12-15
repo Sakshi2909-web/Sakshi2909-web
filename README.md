@@ -17,6 +17,25 @@ Aspiring AI/ML Developer | MCA (AI & ML) Student | Passionate about Building Sma
 - 💻 Skilled in **Java, Python, C++, SQL, OOP, DBMS & SDLC**
 - 🚀 Built a **Multi Banking Transaction System** using **Java/J2EE & Oracle**
 - 🤖 Developed a **Student Performance Prediction System** using Machine Learning
+- ## 🛠️ Tech Stack
+
+**Programming Languages**
+Python | C++ | Java | SQL
+
+**AI / Machine Learning**
+Machine Learning | Generative AI | LLM APIs | RAG | PyTorch | Scikit-learn
+
+**Backend Development**
+FastAPI | JDBC | Java Servlets | JSP
+
+**Databases**
+MySQL | Oracle | SQLite
+
+**Tools & Platforms**
+Git | GitHub | VS Code | Jupyter Notebook | Power BI
+
+**Libraries**
+Pandas | NumPy
 - 📚 Regularly solving **Data Structures & Algorithms** problems on LeetCode
 - 📫 Reach me at **sakshi290902@gmail.com**
 - ⚡ I enjoy solving coding challenges and building real-world applications.
