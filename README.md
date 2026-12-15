@@ -165,5 +165,12 @@ https://github.com/Sakshi2909-web/MultiBankingTransactionSystem
 <p align="center">
 
 > **"Code. Learn. Build. Improve. Repeat." 🚀**
+> 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sakshi2909-web&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sakshi2909-web&layout=compact&theme=tokyonight)
+
 
 </p>
